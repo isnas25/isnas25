@@ -2,7 +2,6 @@
   <a href="https://github.com/isnas25?tab=repositories"><img src="./nav-repos.png" width="124" alt="Browse my repositories"></a>
   <a href="https://github.com/isnas25/ISNAS_3D_Portfolio_v2"><img src="./nav-source.png" width="124" alt="Open my portfolio source code"></a>
   <a href="./Isnas-Ahamed-Resume.pdf"><img src="./nav-resume.png" width="124" alt="View my résumé PDF"></a>
-  <a href="https://chatgpt.com/?q=Explain%20how%20Java%20classes%2C%20encapsulation%2C%20and%20collections%20can%20structure%20a%20small%20student%20management%20system.%20Use%20a%20brief%20example%20for%20a%20software%20engineering%20student."><img src="./nav-chatgpt.png" width="124" alt="Open ChatGPT with a question about Java OOP"></a>
 </p>
 
 <p align="center">
