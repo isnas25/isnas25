@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-  <a href="#java-projects"><img src="./java.png" width="48%" alt="Java projects. Object-oriented programming."></a>
-  <a href="#web-projects"><img src="./web.png" width="48%" alt="Web projects. Responsive interfaces."></a>
+  <a href="#java-projects"><img src="./java-3d.png" width="48%" alt="Java projects. Object-oriented programming."></a>
+  <a href="#web-projects"><img src="./web-3d.png" width="48%" alt="Web projects. Responsive interfaces."></a>
 </p>
 <p align="center">
-  <a href="#education"><img src="./education.png" width="48%" alt="Education. BSc (Hons) Software Engineering."></a>
-  <a href="./Isnas-Ahamed-Resume.pdf"><img src="./resume.png" width="48%" alt="Résumé. View the one-page PDF."></a>
+  <a href="#education"><img src="./education-3d.png" width="48%" alt="Education. BSc (Hons) Software Engineering."></a>
+  <a href="./Isnas-Ahamed-Resume.pdf"><img src="./resume-3d.png" width="48%" alt="Résumé. View the one-page PDF."></a>
 </p>
 
 <h2>About me</h2>
